@@ -14,8 +14,11 @@ region=cn-hongkong
 #region=cn-hangzhou
 #region=ap-southeast-1
 
-for i in 1 2 3; do 
+for i in 1 2 3 4 5; do 
+    echo "Ask DNS for ${region}"
     nslookup ecs.${region}.aliyuncs.com
+    nslookup ecs-cn-hangzhou.aliyuncs.com
+    sleep 0.5
 done
 
 set -e

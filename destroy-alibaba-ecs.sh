@@ -4,6 +4,8 @@ region=cn-hongkong
 
 for i in 1 2 3; do 
     nslookup ecs.${region}.aliyuncs.com
+    nslookup ecs-cn-hangzhou.aliyuncs.com
+    sleep 0.5
 done
 
 # stop instance
